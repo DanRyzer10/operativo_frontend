@@ -1,10 +1,10 @@
 <script setup lang="ts">
     import UserProfile from '@/components/UserProfile.vue';
     import { ProgressBar } from 'primevue';
-import { ref } from 'vue';
-
+import { provide, ref } from 'vue';
     const menuOpen = ref(false);
-
+    const isLoading = ref(false);
+    provide('isLoading', isLoading);
 </script>
 
 
@@ -32,7 +32,7 @@ import { ref } from 'vue';
             </div>
             
         </header>
-        <ProgressBar class="bg-background" mode="indeterminate" style="height: 6px;"></ProgressBar>
+        <ProgressBar v-if="isLoading" class="bg-background" mode="indeterminate" style="height: 6px;"></ProgressBar>
 
         <div class="flex flex-1 overflow-hidden relative">
             <div 

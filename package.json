@@ -16,7 +16,10 @@
   "dependencies": {
     "@primeuix/themes": "2.0.2",
     "@tailwindcss/vite": "4.1.18",
+    "@vue-flow/background": "^1.3.2",
+    "@vue-flow/controls": "^1.1.3",
     "@vue-flow/core": "1.48.1",
+    "@vue-flow/minimap": "^1.5.4",
     "pinia": "3.0.4",
     "primevue": "4.5.4",
     "tailwindcss": "4.1.18",

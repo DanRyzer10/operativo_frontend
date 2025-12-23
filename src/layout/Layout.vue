@@ -22,12 +22,15 @@ import { ref } from 'vue';
             <div>
                 Bienvenido Usuario
             </div>
-
-            <UserProfile
-            avatar-url="https://static.wikia.nocookie.net/personajes-de-ficcion-database/images/6/64/Goku_Base.png/revision/latest/scale-to-width-down/421?cb=20191013160430&path-prefix=es"
-            size="large"
-            shape="circle"
-                        />
+            <div class="flex items-center gap-3 ">
+                <Button icon="pi pi-bell" severity="warn" rounded aria-label="Notification" />
+                <UserProfile
+                avatar-url="https://static.wikia.nocookie.net/personajes-de-ficcion-database/images/6/64/Goku_Base.png/revision/latest/scale-to-width-down/421?cb=20191013160430&path-prefix=es"
+                size="large"
+                shape="circle"
+                            />
+            </div>
+            
         </header>
         <ProgressBar class="bg-background" mode="indeterminate" style="height: 6px;"></ProgressBar>
 
